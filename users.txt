@@ -1,0 +1,4 @@
+Иванов Иван Иванович;login;$2y$10$mBjO64D/S5JbSvZu/n3mUevLnQ8o5VdEWgaJoASIHTxfNgZlTF7Da
+Иванов Иван Иванович;login;$2y$10$mBjO64D/S5JbSvZu/n3mUevLnQ8o5VdEWgaJoASIHTxfNgZlTF7Da
+Иванов Иван Иванович;login;$2y$10$mBjO64D/S5JbSvZu/n3mUevLnQ8o5VdEWgaJoASIHTxfNgZlTF7Da
+Вася Пупкин;login123;$2y$10$kCk/ak0KM78jc169Q5Dnt.zOLecj.9uy2R.jLihb.Kiu4AqyJFAwq
